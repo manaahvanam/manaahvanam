@@ -2,6 +2,7 @@
 
 import { loadHomepageData } from "./services/dataService.js";
 import { getGeneralInquiryUrl } from "./utils/whatsapp.js";
+import { getInstagramDmUrl } from "./utils/instagram.js";
 import { initHeroStage } from "./components/heroStage.js";
 import {
   initCanvasMorph,
@@ -45,6 +46,20 @@ function populateContactBindings(siteConfig) {
     }
     emailLink.hidden = false;
   }
+}
+
+function bindInstagramDmLinks(siteConfig) {
+  const url = getInstagramDmUrl(siteConfig);
+
+  document.querySelectorAll('[data-instagram="dm"]').forEach((element) => {
+    if (url) {
+      element.setAttribute("href", url);
+      element.removeAttribute("aria-disabled");
+    } else {
+      element.removeAttribute("href");
+      element.setAttribute("aria-disabled", "true");
+    }
+  });
 }
 
 function bindSealReplay() {
@@ -120,6 +135,7 @@ async function initializeHomepage() {
   }
   bindSealReplay();
   const { siteConfig, invites, pricing, errors } = await loadHomepageData();
+  bindInstagramDmLinks(siteConfig);
 
   for (const [dataName, error] of Object.entries(errors)) {
     if (error) {
