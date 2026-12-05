@@ -1,0 +1,158 @@
+{
+  "itemsPerPage": 6,
+  "invites": [
+    {
+      "id": "royal-telugu-muhurtham",
+      "title": "Royal Telugu Muhurtham",
+      "occasion": "Weddings",
+      "format": "Interactive Web Invite",
+      "language": "English + Telugu",
+      "liveUrl": "https://manaahvanam.com/sampleinvite",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#FDF9F2",
+        "accent": "#C6923A",
+        "subtitle": "A timeless celebration of love, family, and Telugu tradition",
+        "motif": "Temple arch with antique-gold floral details"
+      },
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "ivory-mandapam-wedding",
+      "title": "Ivory Mandapam Wedding",
+      "occasion": "Weddings",
+      "format": "Animated Video Invite",
+      "language": "English",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#F4EBDD",
+        "accent": "#C6923A",
+        "subtitle": "An intimate invitation framed in silk and gold",
+        "motif": "Ivory mandapam with delicate jasmine garlands"
+      },
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "auspicious-new-beginnings",
+      "title": "Auspicious New Beginnings",
+      "occasion": "Gruhapravesham",
+      "format": "Interactive Web Invite",
+      "language": "English + Telugu",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#FDF9F2",
+        "accent": "#9B6A2F",
+        "subtitle": "Come bless our new home and share in our happiness",
+        "motif": "Traditional toranam and warm brass-lamp accents"
+      },
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "home-blessed-home",
+      "title": "Home, Blessed Home",
+      "occasion": "Gruhapravesham",
+      "format": "WhatsApp E-Card",
+      "language": "తెలుగు",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#F4EBDD",
+        "accent": "#C6923A",
+        "subtitle": "A heartfelt housewarming invitation for family and friends",
+        "motif": "Maroon doorway with gold kolam-inspired linework"
+      },
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "little-star-birthday",
+      "title": "Little Star Birthday",
+      "occasion": "Birthdays",
+      "format": "Animated Video Invite",
+      "language": "English",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#FDF9F2",
+        "accent": "#C6923A",
+        "subtitle": "Join us for a joyful day of wishes, cake, and laughter",
+        "motif": "Playful gold stars on a soft ivory backdrop"
+      },
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "our-forever-begins",
+      "title": "Our Forever Begins",
+      "occasion": "Love Proposals",
+      "format": "Interactive Web Invite",
+      "language": "English",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#F4EBDD",
+        "accent": "#A87442",
+        "subtitle": "A thoughtful, personal way to ask a once-in-a-lifetime question",
+        "motif": "Deep-maroon lettering with a pair of golden hearts"
+      },
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "half-saree-swarna",
+      "title": "Swarna Half-Saree Ceremony",
+      "occasion": "Traditional Milestones",
+      "format": "WhatsApp E-Card",
+      "language": "English + Telugu",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#FDF9F2",
+        "accent": "#C6923A",
+        "subtitle": "Celebrating a cherished family milestone with grace",
+        "motif": "Silk-saree folds and fine antique-gold ornamentation"
+      },
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "welcome-baby-anaya",
+      "title": "Welcome, Baby Anaya",
+      "occasion": "Baby & Naming Ceremonies",
+      "format": "Interactive Web Invite",
+      "language": "English",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#F4EBDD",
+        "accent": "#C6923A",
+        "subtitle": "A sweet gathering to welcome our little one and share her name",
+        "motif": "Soft ivory cradle motif with delicate golden accents"
+      },
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "golden-jubilee-celebration",
+      "title": "Golden Jubilee Celebration",
+      "occasion": "Anniversaries",
+      "format": "WhatsApp E-Card",
+      "language": "English + Telugu",
+      "liveUrl": "",
+      "thumbnail": "",
+      "previewTheme": {
+        "bg": "#FDF9F2",
+        "accent": "#C6923A",
+        "subtitle": "Fifty years of love, family, and treasured memories",
+        "motif": "Maroon anniversary seal with a golden jubilee wreath"
+      },
+      "featured": false,
+      "active": true
+    }
+  ]
+}

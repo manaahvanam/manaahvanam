@@ -1,0 +1,57 @@
+{
+  "currency": "₹",
+  "showPrices": true,
+  "quoteFallbackLabel": "Request Custom Quote",
+  "packages": [
+    {
+      "id": "ecard-poster",
+      "name": "WhatsApp E-Card / Poster",
+      "badge": "",
+      "pricePrefix": "Starting at",
+      "price": 599,
+      "turnaround": "24–48 Hours",
+      "features": [
+        "Custom design for your occasion",
+        "Optimized for WhatsApp sharing",
+        "One revision included",
+        "High-resolution digital delivery"
+      ],
+      "featured": false,
+      "active": true
+    },
+    {
+      "id": "interactive-web-invite",
+      "name": "Interactive Web Invite",
+      "badge": "Most Popular",
+      "pricePrefix": "Starting at",
+      "price": 1499,
+      "turnaround": "2–3 Days",
+      "features": [
+        "Custom manaahvanam.com/your-event invitation link",
+        "Live event countdown",
+        "Multi-event schedule",
+        "Google Maps venue directions",
+        "Photo gallery, music, and RSVP options"
+      ],
+      "featured": true,
+      "active": true
+    },
+    {
+      "id": "complete-celebration-suite",
+      "name": "Complete Celebration Suite",
+      "badge": "Best Value",
+      "pricePrefix": "Starting at",
+      "price": 2999,
+      "turnaround": "3–5 Days",
+      "features": [
+        "Coordinated invitation designs across formats",
+        "Interactive web invite with event countdown",
+        "Matching WhatsApp e-card and social poster",
+        "Personalized event schedule and venue details",
+        "Priority design support and revisions"
+      ],
+      "featured": false,
+      "active": true
+    }
+  ]
+}

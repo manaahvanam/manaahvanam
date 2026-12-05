@@ -1,0 +1,536 @@
+/* Motion and interaction animations for the phased homepage experience. */
+
+/* Phase 4: Restrained veil, navigation, and hero-stage entrance motion. */
+
+/* Phase 5: Reduced-motion-aware occasion ribbon movement. */
+
+/* Phase 6: Portfolio canvas morph, spotlight, and preview transitions. */
+
+/* Phase 7: Pricing and contact interaction transitions. */
+
+/* Phase 4: Seal halo, opening ripple, and silk-panel reveal. */
+
+.seal-open-button {
+  position: relative;
+}
+
+.seal-open-button::before {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: var(--space-4);
+  inset-inline-start: 50%;
+  width: clamp(7.5rem, 22vw, 10.5rem);
+  aspect-ratio: 1;
+  transform: translate(-50%, -0.5rem) scale(0.9);
+  border: 1px solid rgba(198, 146, 58, 0.72);
+  border-radius: 50%;
+  content: "";
+  opacity: 0;
+  animation: seal-halo-pulse 2.5s var(--ease-standard) infinite;
+}
+
+.seal-intro.is-active .seal-open-button__medallion {
+  animation: seal-medallion-breathe 2.5s var(--ease-standard) infinite;
+}
+
+.seal-intro.is-opening .seal-panel--left {
+  transform: translateX(-100%);
+  transition: transform 1.05s var(--ease-emphasized);
+}
+
+.seal-intro.is-opening .seal-panel--right {
+  transform: translateX(100%);
+  transition: transform 1.05s var(--ease-emphasized);
+}
+
+.seal-intro.is-opening .seal-intro__center {
+  transform: scale(0.82);
+  opacity: 0;
+  transition:
+    transform 520ms var(--ease-standard),
+    opacity 520ms var(--ease-standard);
+}
+
+.seal-intro.is-opening .seal-intro__seam,
+.seal-intro.is-opening .seal-skip-button {
+  opacity: 0;
+  transition: opacity 320ms var(--ease-standard);
+}
+
+.seal-intro.is-opening .seal-open-button::after {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline-start: 50%;
+  width: clamp(6.5rem, 19vw, 9.5rem);
+  aspect-ratio: 1;
+  transform: translate(-50%, 0) scale(0.25);
+  border: 2px solid rgba(198, 146, 58, 0.74);
+  border-radius: 50%;
+  content: "";
+  animation: seal-ripple 760ms var(--ease-emphasized) both;
+}
+
+.seal-intro.is-opening {
+  animation: veil-clear 1.05s 120ms var(--ease-standard) forwards;
+}
+
+.seal-intro.is-skipped {
+  animation: none;
+}
+
+/* Phase 4: Headline reveal and drifting ambient gold dust. */
+
+#hero:not(.is-revealed) .hero-title__line {
+  transform: translateY(115%);
+  opacity: 0;
+}
+
+#hero.is-revealed .hero-title__line {
+  animation: headline-line-reveal 850ms var(--ease-emphasized) both;
+}
+
+#hero.is-revealed .hero-title__line-mask:nth-child(2) .hero-title__line {
+  animation-delay: 150ms;
+}
+
+.hero-dust span {
+  animation: gold-dust-drift 9s ease-in-out infinite;
+}
+
+.hero-dust span:nth-child(2n) {
+  animation-delay: -4s;
+}
+
+.hero-dust span:nth-child(3n) {
+  animation-delay: -7s;
+}
+
+/* Phase 4: Liquid gold CTA sweep and low-motion phone-preview effects. */
+
+.button--primary::after {
+  position: absolute;
+  z-index: 0;
+  inset-block: -40%;
+  inset-inline-start: -42%;
+  width: 34%;
+  transform: translateX(-150%) skewX(-20deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.52), transparent);
+  content: "";
+  opacity: 0.8;
+  pointer-events: none;
+  transition: transform 700ms var(--ease-emphasized);
+}
+
+.button--primary:hover::after,
+.button--primary:focus-visible::after {
+  transform: translateX(520%) skewX(-20deg);
+}
+
+.navbar-mobile-drawer:not([hidden]) {
+  animation: mobile-drawer-reveal var(--duration-normal) var(--ease-emphasized) both;
+}
+
+.hero-effect-particle {
+  animation: phone-effect-drift 6.8s var(--ease-standard) var(--particle-delay, 0s) infinite;
+}
+
+.hero-effect-layer[data-effect="petals"] .hero-effect-particle {
+  border-radius: 100% 0 100% 0;
+  background: linear-gradient(140deg, var(--accent-champagne), var(--phone-accent));
+}
+
+.hero-effect-layer[data-effect="sparkles"] .hero-effect-particle {
+  border-radius: 0;
+  background: var(--accent-champagne);
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+}
+
+.hero-effect-layer[data-effect="hearts"] .hero-effect-particle {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: transparent;
+}
+
+.hero-effect-layer[data-effect="hearts"] .hero-effect-particle::before {
+  color: var(--phone-accent);
+  content: "♥";
+  font-size: 0.85rem;
+}
+
+.hero-effect-layer[data-effect="confetti"] .hero-effect-particle {
+  width: 0.32rem;
+  height: 0.58rem;
+  border-radius: 0.08rem;
+  background: var(--phone-accent);
+}
+
+@keyframes seal-halo-pulse {
+  0% {
+    transform: translate(-50%, -0.5rem) scale(0.84);
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(-50%, -0.5rem) scale(1.16);
+    opacity: 0;
+  }
+}
+
+@keyframes seal-medallion-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+}
+
+@keyframes seal-ripple {
+  0% {
+    transform: translate(-50%, 0) scale(0.25);
+    opacity: 0.88;
+  }
+  100% {
+    transform: translate(-50%, 0) scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes veil-clear {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes headline-line-reveal {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes gold-dust-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.34;
+  }
+  70% {
+    opacity: 0.15;
+  }
+  100% {
+    transform: translate3d(0.4rem, -2.2rem, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes phone-effect-drift {
+  0% {
+    transform: translate3d(0, -0.6rem, 0) rotate(0deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.68;
+  }
+  80% {
+    opacity: 0.44;
+  }
+  100% {
+    transform: translate3d(0.35rem, 23rem, 0) rotate(260deg);
+    opacity: 0;
+  }
+}
+
+@keyframes mobile-drawer-reveal {
+  from {
+    transform: translateY(-0.5rem);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seal-open-button::before,
+  .seal-intro.is-active .seal-open-button__medallion,
+  .hero-dust span,
+  .hero-effect-particle,
+  .navbar-mobile-drawer:not([hidden]) {
+    animation: none;
+  }
+
+  .seal-intro.is-opening .seal-panel--left,
+  .seal-intro.is-opening .seal-panel--right,
+  .seal-intro.is-opening .seal-intro__center,
+  .seal-intro.is-opening .seal-intro__seam,
+  .seal-intro.is-opening .seal-skip-button,
+  .button--primary::after {
+    transition: none;
+  }
+
+  #hero:not(.is-revealed) .hero-title__line,
+  #hero.is-revealed .hero-title__line {
+    transform: none;
+    opacity: 1;
+    animation: none;
+  }
+
+  .hero-dust span,
+  .hero-effect-particle {
+    opacity: 0.14;
+  }
+}
+
+/* Phase 5: Dual-direction occasion marquee and scroll-triggered reveals. */
+
+.occasion-ribbon__track--left {
+  animation: occasion-glide-left 38s linear infinite;
+}
+
+.occasion-ribbon__track--right {
+  animation: occasion-glide-right 42s linear infinite;
+}
+
+.occasion-ribbon:hover .occasion-ribbon__track,
+.occasion-ribbon:focus-within .occasion-ribbon__track {
+  animation-play-state: paused;
+}
+
+[data-reveal] {
+  transform: translate3d(0, 1.25rem, 0);
+  opacity: 0;
+  transition:
+    transform 700ms var(--ease-emphasized),
+    opacity 700ms var(--ease-standard);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+[data-reveal].is-visible {
+  transform: translate3d(0, 0, 0);
+  opacity: 1;
+}
+
+[data-reveal="line"] path {
+  stroke-dasharray: 340;
+  stroke-dashoffset: 340;
+  transition: stroke-dashoffset 1100ms var(--ease-emphasized);
+}
+
+[data-reveal="line"].is-visible path {
+  stroke-dashoffset: 0;
+}
+
+.service-card:hover::after,
+.service-card:focus-within::after {
+  transform: translateX(120%);
+  opacity: 1;
+  transition:
+    transform 900ms var(--ease-emphasized),
+    opacity 180ms var(--ease-standard);
+}
+
+@keyframes occasion-glide-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes occasion-glide-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .occasion-ribbon {
+    display: block;
+    overflow: visible;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .occasion-ribbon__track,
+  .occasion-ribbon__track--left,
+  .occasion-ribbon__track--right {
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-4);
+    animation: none;
+  }
+
+  .occasion-ribbon__group {
+    display: contents;
+  }
+
+  .occasion-ribbon__group[aria-hidden="true"] {
+    display: none;
+  }
+
+  [data-reveal],
+  [data-reveal].is-visible {
+    transform: none;
+    opacity: 1;
+    transition: none;
+  }
+
+  [data-reveal="line"] path,
+  [data-reveal="line"].is-visible path {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+
+  .service-card::after {
+    display: none;
+  }
+}
+
+/* Phase 6: Portfolio card lift, spotlight-ready canvas, and modal transitions. */
+
+.portfolio-card:hover,
+.portfolio-card:focus-within {
+  transform: translate3d(0, -0.45rem, 0) scale(1.012);
+}
+
+.portfolio-card:hover::after,
+.portfolio-card:focus-within::after {
+  transform: translateX(120%);
+  opacity: 1;
+  transition:
+    transform 850ms var(--ease-emphasized),
+    opacity 160ms var(--ease-standard);
+}
+
+.preview-modal.is-open .preview-modal__backdrop {
+  animation: preview-backdrop-in 240ms ease-out both;
+}
+
+.preview-modal.is-open .preview-modal__dialog {
+  animation: preview-dialog-in 360ms var(--ease-emphasized) both;
+}
+
+.preview-phone__loading {
+  animation: preview-loading-sweep 1.35s ease-in-out infinite;
+}
+
+@keyframes preview-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes preview-dialog-in {
+  from {
+    transform: translate3d(0, 0.8rem, 0) scale(0.975);
+    opacity: 0;
+  }
+  to {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes preview-loading-sweep {
+  0% {
+    transform: translate3d(-120%, 0, 0);
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(120%, 0, 0);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-card,
+  .portfolio-card:hover,
+  .portfolio-card:focus-within {
+    transform: none;
+    transition: none;
+  }
+
+  .portfolio-card::after,
+  .portfolio-card:hover::after,
+  .portfolio-card:focus-within::after {
+    display: none;
+    animation: none;
+    transition: none;
+  }
+
+  .portfolio-spotlight {
+    background: radial-gradient(ellipse at center, rgba(232, 198, 119, 0.05), transparent 68%);
+  }
+
+  .preview-modal.is-open .preview-modal__backdrop,
+  .preview-modal.is-open .preview-modal__dialog,
+  .preview-phone__loading {
+    animation: none;
+  }
+}
+
+/* Phase 7: Package sheen, journey card elevation, and restrained footer affordance. */
+
+.pricing-card:hover,
+.pricing-card:focus-within {
+  transform: translate3d(0, -0.35rem, 0);
+}
+
+.pricing-card--featured:hover,
+.pricing-card--featured:focus-within {
+  transform: translate3d(0, -1rem, 0);
+}
+
+.pricing-card:hover::after,
+.pricing-card:focus-within::after {
+  transform: translateX(120%);
+  opacity: 1;
+  transition:
+    transform 850ms var(--ease-emphasized),
+    opacity 160ms var(--ease-standard);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pricing-card,
+  .pricing-card:hover,
+  .pricing-card:focus-within,
+  .pricing-card--featured,
+  .pricing-card--featured:hover,
+  .pricing-card--featured:focus-within,
+  .footer-replay__button,
+  .footer-replay__button:hover {
+    transform: none;
+    transition: none;
+  }
+
+  .pricing-card::after,
+  .pricing-card:hover::after,
+  .pricing-card:focus-within::after {
+    display: none;
+    animation: none;
+    transition: none;
+  }
+}

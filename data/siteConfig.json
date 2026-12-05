@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "name": "ManaAhvanam",
+    "subName": "DigitalInvites studio",
+    "tagline": "Timeless Traditions. Modern Invitations.",
+    "logoPath": "assets/images/logo.jpg",
+    "region": "Crafting digital invites across India & Worldwide",
+    "description": "Create elegant digital wedding invitations, event e-cards, and interactive celebration websites with ManaAhvanam."
+  },
+  "contact": {
+    "whatsappNumber": "91XXXXXXXXXX",
+    "defaultWhatsappMessage": "Hello ManaAhvanam! I would love to know more about your digital invitations.",
+    "instagramUrl": "https://instagram.com/manaahvanam",
+    "instagramHandle": "@manaahvanam",
+    "email": "manaahvanam@gmail.com"
+  },
+  "languages": {
+    "core": [
+      "English",
+      "తెలుగు",
+      "Bilingual English + Telugu"
+    ],
+    "onRequest": [
+      "Tamil",
+      "Kannada",
+      "Hindi"
+    ]
+  },
+  "heroPresets": [
+    {
+      "id": "wedding",
+      "label": "Wedding",
+      "badge": "A celebration of togetherness",
+      "teluguGreeting": "శుభ వివాహం",
+      "headline": "Two hearts, one beautiful beginning",
+      "subline": "Join us as we celebrate a lifetime of love and tradition.",
+      "eventDateISO": "2027-02-14T10:30:00+05:30",
+      "venue": "Sri Lakshmi Convention Hall, Hyderabad",
+      "theme": {
+        "bg": "#FDF9F2",
+        "surface": "#F4EBDD",
+        "accent": "#C6923A",
+        "text": "#4A0A0A"
+      },
+      "effect": "petals"
+    },
+    {
+      "id": "gruhapravesham",
+      "label": "Gruhapravesham",
+      "badge": "A new home, a blessed beginning",
+      "teluguGreeting": "గృహప్రవేశం",
+      "headline": "A new home filled with blessings",
+      "subline": "Please join our family for this joyful housewarming celebration.",
+      "eventDateISO": "2027-03-21T08:00:00+05:30",
+      "venue": "Our New Home, Vijayawada",
+      "theme": {
+        "bg": "#FDF9F2",
+        "surface": "#F4EBDD",
+        "accent": "#C6923A",
+        "text": "#2B0505"
+      },
+      "effect": "sparkles"
+    },
+    {
+      "id": "proposal",
+      "label": "Love Proposal",
+      "badge": "A little moment, a forever story",
+      "teluguGreeting": "మనసులో మాట",
+      "headline": "Will you make this story ours?",
+      "subline": "A heartfelt question deserves a moment made just for us.",
+      "eventDateISO": "2027-05-01T18:30:00+05:30",
+      "venue": "The Garden Pavilion, Bengaluru",
+      "theme": {
+        "bg": "#FDF9F2",
+        "surface": "#F4EBDD",
+        "accent": "#C6923A",
+        "text": "#4A0A0A"
+      },
+      "effect": "hearts"
+    },
+    {
+      "id": "birthday",
+      "label": "Birthday",
+      "badge": "A year more wonderful",
+      "teluguGreeting": "జన్మదిన శుభాకాంక్షలు",
+      "headline": "Make a wish and celebrate",
+      "subline": "Good friends, happy memories, and a day full of joy await.",
+      "eventDateISO": "2027-08-15T17:00:00+05:30",
+      "venue": "The Courtyard, Chennai",
+      "theme": {
+        "bg": "#FDF9F2",
+        "surface": "#F4EBDD",
+        "accent": "#C6923A",
+        "text": "#2B0505"
+      },
+      "effect": "confetti"
+    }
+  ]
+}
